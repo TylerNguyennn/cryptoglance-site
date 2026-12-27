@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Glance Support</title>
+<meta name="description" content="Help and contact for Crypto Glance, a menu bar crypto price ticker for Mac.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, plain, reassuring: a well-set policy memo.
+   IDEA: a printed one-page policy sheet, with the one-line answer up top.
+   PICTURE: the summary table of "what leaves your Mac" is the graphic.
+   COLOUR and TYPE: white and black, concrete planes, one yellow marker; Hanken Grotesk.
+   LAYOUT: single calm column, 720px, headings that state their point. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111,#ececea);--mute:light-dark(#55554f,#a9a9a3);--plane:light-dark(#efefec,#262624);--line:light-dark(#d8d8d4,#3a3a37);--mark:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,-apple-system,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,72px) max(5vw,18px) 64px}
+.app{font-weight:600;color:var(--mute);margin:0 0 18px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:500;margin:0 0 18px;text-wrap:balance}
+h1 span{background:linear-gradient(transparent 62%,var(--mark) 62%);color:#111;padding:0 .08em}
+:root[data-theme=dark] h1 span,:root:not([data-theme=light]) h1 span{color:inherit}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) h1 span{background:linear-gradient(transparent 62%,#6b6200 62%)}}
+:root[data-theme=dark] h1 span{background:linear-gradient(transparent 62%,#6b6200 62%)}
+.lede{font-size:19px;max-width:62ch;margin:0 0 34px}
+.date{color:var(--mute);font-size:14px;margin:0 0 40px}
+h2{font-size:22px;font-weight:600;line-height:1.25;margin:44px 0 10px;text-wrap:balance}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}li{margin:6px 0}
+.sheet{background:var(--plane);border-radius:14px;padding:6px 18px;margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-weight:600;color:var(--mute);font-size:13.5px}
+td:first-child{font-weight:600;white-space:nowrap}
+a{color:inherit;text-underline-offset:3px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<p class="app">Crypto Glance for Mac</p>
+<h1>Need a hand with <span>Crypto Glance</span>?</h1>
+<p class="lede">Crypto Glance shows live crypto prices in your Mac menu bar and on your desktop, with price alerts. Prices come from the public market data of Binance, Coinbase and Kraken.</p>
+<h2>Contact</h2>
+<p>Email <a href="mailto:tainh.usuk@gmail.com?subject=Crypto%20Glance%20support">tainh.usuk@gmail.com</a>. Please include your macOS version and the app version. You'll usually get a reply within 2 business days.</p>
+<h2>Common questions</h2>
+<div class="sheet">
+<table class="stack">
+<thead><tr><th>Question</th><th>Answer</th></tr></thead>
+<tbody>
+<tr><td>Where is the app?</td><td>It lives in the menu bar (top-right), not in the Dock. If the menu bar is full or the icon is behind the notch, press ⌘ Space, type “Crypto Glance” and press Return to open its window.</td></tr>
+<tr><td>Add or remove coins</td><td>Menu bar icon → Manage Coins….</td></tr>
+<tr><td>Alerts don't show</td><td>Allow notifications for Crypto Glance in System Settings → Notifications.</td></tr>
+<tr><td>Restore Pro</td><td>Open the Pro tab and choose Restore Purchases, signed in with the same Apple ID.</td></tr>
+<tr><td>Refunds</td><td>Purchases are handled by Apple. Request one at <a href="https://reportaproblem.apple.com" rel="noreferrer">reportaproblem.apple.com</a>.</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Privacy</h2>
+<p>The app collects no data about you. Read the <a href="privacy.html">privacy policy</a>.</p>
+<footer>Crypto Glance is not affiliated with Binance, Coinbase or Kraken. Prices are for information only and are not financial advice.</footer>
+</main>
+</body>
+</html>
